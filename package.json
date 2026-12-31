@@ -1,0 +1,9 @@
+{
+  "name": "cannibal-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Find pages of one site that compete for the same Google searches.",
+  "license": "MIT",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
